@@ -105,8 +105,8 @@ export default function Experiences() {
 												components={{
 													p: ({ children }) => (
 														<p className='flex gap-2 items-start'>
-															<span className='text-white/35 mt-1.5 shrink-0'>•</span>
-															{children}
+															<span className='text-white/35 shrink-0'>•</span>
+															<span className='min-w-0 flex-1'>{children}</span>
 														</p>
 													),
 													a: ({ children, href }) => (
