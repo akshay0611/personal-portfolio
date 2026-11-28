@@ -10,6 +10,10 @@ import mbtImg from '../../../public/images/project/mbt.webp';
 import greenlineImg from '../../../public/images/project/greenline.webp';
 import khajaMobilesImg from '../../../public/images/project/khajamobiles.webp';
 import eduLinkUpImg from '../../../public/images/project/edulinkup.webp';
+import dRajeshImg from '../../../public/images/project/d-rajesh-productions.jpg';
+import gadgetWorldImg from '../../../public/images/project/gadgetworld.webp';
+import ganeshSweetsImg from '../../../public/images/project/ganeshsweets-showcase.png';
+// import mzoneImg from '../../../public/images/project/mzone.webp';
 export const allProjects: { [key: string]: ProjectProps } = {
 
 
@@ -396,5 +400,119 @@ Evolved from an open-source community initiative into a broader developer ecosys
 	],
 },
 
+	dRajeshProductions: {
+		fromDate: '2026',
+		toDate: '2026',
+		projectName: 'D. Rajesh Productions',
+		orgName: 'Tensorik Technologies • Client: D. Rajesh Productions',
+		imageURL: dRajeshImg,
+		logoFit: 'cover',
+		featured: false,
+		description: `
+Client Project · Tensorik Technologies
+
+Designed and developed a cinematic film production website with a private publishing workspace for D. Rajesh Productions. The platform showcases films, journals, and visual galleries, while giving administrators a dedicated dashboard to manage content and incoming enquiries.
+
+![](/images/project/d-rajesh-productions.jpg)
+
+### Key Features:
+- **Film Catalogue**: Searchable filmography with genre and year filters.
+- **Visual Archive**: Categorized desktop and mobile galleries for photography and promotional artwork.
+- **Admin Workspace**: Private dashboard for managing content totals, publishing actions, film records, and enquiries.
+		`,
+		viewUrl: 'https://www.drajeshproductions.com/',
+		techStack: [
+			'skill_nextjs',
+			'skill_reactjs',
+			'skill_typescript',
+			'skill_tailwindcss',
+		],
+	},
+
+	gadgetWorld: {
+		fromDate: '2026',
+		toDate: '2026',
+		projectName: 'Gadget World',
+		orgName: 'Tensorik Technologies • Client: Gadget World',
+		imageURL: gadgetWorldImg,
+		logoFit: 'cover',
+		featured: false,
+		description: `
+Client Project · Tensorik Technologies — Shipped to Google Play (com.tensorik.gadgetworld)
+
+Built an Android shopping app and admin workspace for Gadget World, featuring product browsing, deals, categories, favourites, cart review, order tracking, and catalogue management.
+
+![](/images/project/gadgetworld.webp)
+
+### Key Features:
+- **Shopping Experience**: Featured offers, category browsing, favourites, cart management with coupon support, and order status tracking.
+- **Admin Workspace**: Product management with search, filters, listing controls, and an overview dashboard.
+		`,
+		viewUrl: 'https://play.google.com/store/apps/details?id=com.tensorik.gadgetworld',
+		techStack: [
+			'skill_flutter',
+			'skill_nextjs',
+			'skill_typescript',
+			'skill_tailwindcss',
+		],
+	},
+
+	ganeshSweets: {
+		fromDate: '2026',
+		toDate: '2026',
+		projectName: 'Ganesh Sweets',
+		orgName: 'Tensorik Technologies • Client: Ganesh Sweets',
+		imageURL: ganeshSweetsImg,
+		logoFit: 'cover',
+		featured: false,
+		description: `
+Client Project · Tensorik Technologies
+
+Built a web catalogue for Ganesh Sweets, a Vijayawada sweet shop. Customers can compare sweets and pack sizes (250 g, 500 g, 1 kg), then use WhatsApp to order an item or discuss custom wedding, festival, and corporate bulk orders.
+
+![](/images/project/ganeshsweets-showcase.png)
+
+### Key Features:
+- **Product Catalogue**: Fresh batches, best sellers, and home foods with transparent pricing per pack size.
+- **WhatsApp Ordering**: Prefilled WhatsApp enquiry links for individual items and 9 dedicated service categories.
+		`,
+		viewUrl: 'https://www.ganeshsweets.in/',
+		techStack: [
+			'skill_nextjs',
+			'skill_reactjs',
+			'skill_typescript',
+			'skill_tailwindcss',
+		],
+	},
+
+	/*
+	mzone: {
+		fromDate: '2026',
+		toDate: '2026',
+		projectName: 'MZone',
+		orgName: 'Tensorik Technologies • Client: MZone',
+		imageURL: mzoneImg,
+		logoFit: 'cover',
+		featured: false,
+		description: `
+Client Project · Tensorik Technologies
+
+Built a storefront for MZone bringing everyday tech accessories and iPhone repair options into one site. Visitors can browse by collection, device brand (Apple and Samsung), or workspace gear, or jump directly to iPhone repair services.
+
+![](/images/project/mzone.webp)
+
+### Key Features:
+- **Collection & Brand Browsing**: Dedicated entry points for collections, new arrivals, workspace gear, Apple, and Samsung.
+- **iPhone Repair Services**: Service cards for screen, battery, camera and back glass, and logic board repair with structured contact topics.
+		`,
+		viewUrl: 'https://mzone-two.vercel.app/',
+		techStack: [
+			'skill_nextjs',
+			'skill_reactjs',
+			'skill_typescript',
+			'skill_tailwindcss',
+		],
+	},
+	*/
 
 };
