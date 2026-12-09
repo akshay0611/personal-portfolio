@@ -10,9 +10,9 @@ import mbtImg from '../../../public/images/project/mbt.webp';
 import greenlineImg from '../../../public/images/project/greenline.webp';
 import khajaMobilesImg from '../../../public/images/project/khajamobiles.webp';
 import eduLinkUpImg from '../../../public/images/project/edulinkup.webp';
-import dRajeshImg from '../../../public/images/project/d-rajesh-productions.jpg';
-import gadgetWorldImg from '../../../public/images/project/gadgetworld.webp';
-import ganeshSweetsImg from '../../../public/images/project/ganeshsweets-showcase.png';
+import dRajeshImg from '../../../public/images/project/d-rajesh-productions-logo.png';
+import gadgetWorldImg from '../../../public/images/project/gadgetworld-logo.jpg';
+import ganeshSweetsImg from '../../../public/images/project/ganesh-sweets-logo.png';
 // import mzoneImg from '../../../public/images/project/mzone.webp';
 export const allProjects: { [key: string]: ProjectProps } = {
 
@@ -406,7 +406,7 @@ Evolved from an open-source community initiative into a broader developer ecosys
 		projectName: 'D. Rajesh Productions',
 		orgName: 'Tensorik Technologies • Client: D. Rajesh Productions',
 		imageURL: dRajeshImg,
-		logoFit: 'cover',
+		logoFit: 'contain',
 		featured: false,
 		description: `
 Client Project · Tensorik Technologies
@@ -435,7 +435,7 @@ Designed and developed a cinematic film production website with a private publis
 		projectName: 'Gadget World',
 		orgName: 'Tensorik Technologies • Client: Gadget World',
 		imageURL: gadgetWorldImg,
-		logoFit: 'cover',
+		logoFit: 'contain',
 		featured: false,
 		description: `
 Client Project · Tensorik Technologies — Shipped to Google Play (com.tensorik.gadgetworld)
@@ -463,7 +463,7 @@ Built an Android shopping app and admin workspace for Gadget World, featuring pr
 		projectName: 'Ganesh Sweets',
 		orgName: 'Tensorik Technologies • Client: Ganesh Sweets',
 		imageURL: ganeshSweetsImg,
-		logoFit: 'cover',
+		logoFit: 'contain',
 		featured: false,
 		description: `
 Client Project · Tensorik Technologies
