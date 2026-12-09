@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { MdOutlineExpandLess, MdOutlineExpandMore } from 'react-icons/md';
 import ReactMarkdown from 'react-markdown';
+import DescriptionImage from './DescriptionImage';
 
 interface StoryDescriptionProps extends React.HTMLAttributes<HTMLDivElement> {
 	children: string;
@@ -36,6 +37,7 @@ export default function StoryDescription({
 							h4: 'h3',
 							h5: 'h3',
 							h6: 'h3',
+							img: DescriptionImage,
 						}}
 						allowedElements={[
 							'h1',
@@ -80,6 +82,7 @@ export default function StoryDescription({
 							h4: 'h3',
 							h5: 'h3',
 							h6: 'h3',
+							img: DescriptionImage,
 						}}
 						allowedElements={[
 							'h1',
