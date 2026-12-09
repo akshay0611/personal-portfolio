@@ -13,6 +13,7 @@ import eduLinkUpImg from '../../../public/images/project/edulinkup.webp';
 import dRajeshImg from '../../../public/images/project/d-rajesh-productions-logo.png';
 import gadgetWorldImg from '../../../public/images/project/gadgetworld-logo.jpg';
 import ganeshSweetsImg from '../../../public/images/project/ganesh-sweets-logo.png';
+import mrServicesImg from '../../../public/images/project/mr-services-logo.webp';
 // import mzoneImg from '../../../public/images/project/mzone.webp';
 export const allProjects: { [key: string]: ProjectProps } = {
 
@@ -483,6 +484,32 @@ Built a web catalogue for Ganesh Sweets, a Vijayawada sweet shop. Customers can 
 			'skill_typescript',
 			'skill_tailwindcss',
 		],
+	},
+
+
+	mrServices: {
+		fromDate: '2026',
+		toDate: '2026',
+		projectName: 'MR Services',
+		orgName: 'Tensorik Technologies • Client: MR Services',
+		imageURL: mrServicesImg,
+		logoFit: 'contain',
+		featured: false,
+		description: `
+Client Project · Tensorik Technologies
+
+Built a service website for MR Services, an electronics and home appliance repair business in Visakhapatnam. Visitors can explore repair options, check doorstep service coverage, and contact the team through WhatsApp or phone.
+
+![MR Services homepage showing repair services and WhatsApp booking](/images/project/mr-services-homepage.png)
+
+### Key Features:
+- **Service Discovery**: Dedicated listings for laptop, mobile, LED TV, washing machine, and home theatre repairs.
+- **Direct Enquiries**: Service-specific WhatsApp booking links and click-to-call contact options.
+- **Local Coverage**: Service area information for Madhurawada, Gajuwaka, RTC Complex, Tagarapu Valasa, and MVP Colony.
+- **Business Showcase**: Repair imagery, a workshop video, supported brands, and company information.
+		`,
+		viewUrl: 'https://www.mrservices.co.in/',
+		techStack: ['skill_nextjs', 'skill_reactjs'],
 	},
 
 	/*

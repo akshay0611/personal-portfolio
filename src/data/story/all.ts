@@ -197,6 +197,12 @@ export const fullStory: DeveloperStoryDataProps = [
     },
 
     {
+        id: 'project-mrServices',
+        storyType: 'project',
+        data: allProjects.mrServices,
+    },
+
+    {
         id: 'cert-microsoftAdvertisingCert',
         storyType: 'certificate',
         data: allCertificates.microsoftAdvertisingCert,
