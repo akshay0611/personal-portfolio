@@ -355,6 +355,61 @@ Shipped payment integrity, content protection and delivery, and operator tooling
 		techStack: ['skill_flutter', 'skill_dart', 'skill_nestjs', 'skill_nextjs', 'skill_typescript', 'skill_supabase', 'skill_firebase', 'skill_razorpay'],
 	},
 
+	mbtServiceCentre: {
+		fromDate: 'Dec 2026',
+		toDate: 'Present',
+		projectName: 'MBT One Stop Service Centre',
+		orgName: 'Tensorik Technologies • Client: MBT',
+		imageURL: mbtImg,
+		featured: true,
+		description: `
+Client Project · Tensorik Technologies
+
+Built an internal staff workspace for MBT One Stop Service Centre to manage repair job sheets, payments, expenses, reports, staff access and audit history.
+
+### Key Features:
+- **Job sheets**: Record customer and repair details, complaints, payments, spare costs, status, acceptance, refunds and remarks; find and filter job records.
+- **Accounts and reports**: Review customer payments, spare expenses and other expenses across a selected reporting period.
+- **Staff administration**: Manage staff access with role-based permissions and searchable, date-filtered audit logs.
+- **Responsive workspace**: Forms and navigation adapt to mobile screens, with tables presented as cards on narrow layouts.
+
+### Implementation:
+- **Application**: Next.js and TypeScript.
+- **Authentication and data**: Supabase Auth and Supabase Postgres, with server-side access controls and database policies.
+
+		`,
+		viewUrl: 'https://www.tensoriktechnologies.com/case-studies/mbt-service-centre',
+		techStack: ['skill_nextjs', 'skill_typescript', 'skill_supabase'],
+	},
+
+	tensorikFinBank: {
+		fromDate: 'Dec 2026',
+		toDate: 'Present',
+		projectName: 'Tensorik FinBank',
+		orgName: 'Tensorik Technologies • Demo Product',
+		imageURL: gadgetWorldImg,
+		featured: true,
+		description: `
+Demo Product · Tensorik Technologies
+
+An interactive banking demo for exploring accounts, transactions, cards, payments and financial insights.
+
+### Product Features:
+- **Accounts and activity**: Review savings, current and fixed deposit balances, cash flow, spending breakdown and recent activity.
+- **Transactions**: Filter activity by account, category or payment status.
+- **Payments**: Explore cards, transfers, beneficiaries and scheduled payments.
+- **Financial insights**: Compare income with completed expenses over a selected period and review account statements.
+
+### Tech Stack:
+- **Next.js** for pages, routing and interactive experience.
+- **Tailwind CSS** for responsive layouts and components.
+
+The demo includes a pending ₹620 travel payment to illustrate how pending activity appears separately from completed expenses.
+		`,
+		viewUrl: 'https://tensorik-finbank.vercel.app/',
+		techStack: ['skill_nextjs', 'skill_tailwindcss'],
+	},
+
 
 eduLinkUp: {
 	fromDate: 'Nov 2025',

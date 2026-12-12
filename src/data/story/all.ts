@@ -173,6 +173,18 @@ export const fullStory: DeveloperStoryDataProps = [
     },
 
     {
+        id: 'project-mbtServiceCentre',
+        storyType: 'project',
+        data: allProjects.mbtServiceCentre,
+    },
+
+    {
+        id: 'project-tensorikFinBank',
+        storyType: 'project',
+        data: allProjects.tensorikFinBank,
+    },
+
+    {
         id: 'project-eduLinkUp',
         storyType: 'project',
         data: allProjects.eduLinkUp,
