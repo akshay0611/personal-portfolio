@@ -14,7 +14,7 @@ import dRajeshImg from '../../../public/images/project/d-rajesh-productions-logo
 import gadgetWorldImg from '../../../public/images/project/gadgetworld-logo.jpg';
 import ganeshSweetsImg from '../../../public/images/project/ganesh-sweets-logo.png';
 import mrServicesImg from '../../../public/images/project/mr-services-logo.webp';
-import finbankImg from '../../../public/images/project/finbank/logo.svg';
+import finbankImg from '../../../public/images/project/finbank/logo.png';
 // import mzoneImg from '../../../public/images/project/mzone.webp';
 export const allProjects: { [key: string]: ProjectProps } = {
 
