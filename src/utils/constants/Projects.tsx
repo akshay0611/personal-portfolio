@@ -14,6 +14,7 @@ import dRajeshImg from '../../../public/images/project/d-rajesh-productions-logo
 import gadgetWorldImg from '../../../public/images/project/gadgetworld-logo.jpg';
 import ganeshSweetsImg from '../../../public/images/project/ganesh-sweets-logo.png';
 import mrServicesImg from '../../../public/images/project/mr-services-logo.webp';
+import finbankImg from '../../../public/images/project/finbank/logo.svg';
 // import mzoneImg from '../../../public/images/project/mzone.webp';
 export const allProjects: { [key: string]: ProjectProps } = {
 
@@ -373,6 +374,9 @@ Built an internal staff workspace for MBT One Stop Service Centre to manage repa
 - **Staff administration**: Manage staff access with role-based permissions and searchable, date-filtered audit logs.
 - **Responsive workspace**: Forms and navigation adapt to mobile screens, with tables presented as cards on narrow layouts.
 
+![MBT One Stop Service Centre staff sign-in screen](/images/project/mbt-service-centre/login.webp)
+![MBT One Stop Service Centre job sheets screen](/images/project/mbt-service-centre/job-sheets.webp)
+
 ### Implementation:
 - **Application**: Next.js and TypeScript.
 - **Authentication and data**: Supabase Auth and Supabase Postgres, with server-side access controls and database policies.
@@ -387,12 +391,15 @@ Built an internal staff workspace for MBT One Stop Service Centre to manage repa
 		toDate: 'Present',
 		projectName: 'Tensorik FinBank',
 		orgName: 'Tensorik Technologies • Demo Product',
-		imageURL: gadgetWorldImg,
+		imageURL: finbankImg,
 		featured: true,
 		description: `
 Demo Product · Tensorik Technologies
 
 An interactive banking demo for exploring accounts, transactions, cards, payments and financial insights.
+
+![FinBank transactions filtered to a pending travel payment](/images/project/finbank/transactions.jpg)
+![FinBank analytics showing income, completed expenses and category breakdown](/images/project/finbank/analytics.jpg)
 
 ### Product Features:
 - **Accounts and activity**: Review savings, current and fixed deposit balances, cash flow, spending breakdown and recent activity.
